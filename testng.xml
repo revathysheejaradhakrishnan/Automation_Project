@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="policybazar_TestPackage.CityPage_TestClass"/>
+      <class name="policybazar_TestPackage.HomePage_TestClass"/>
+      <class name="policybazar_TestPackage.InfoPage_TestClass"/>
+      <class name="policybazar_TestPackage.PlanPage_TestClass"/>
+      <class name="policybazar_TestPackage.MedicalHstryPage_TestClass"/>
+      <class name="policybazar_TestPackage.AgePage_TestClass"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
