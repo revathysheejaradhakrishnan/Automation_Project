@@ -39,6 +39,7 @@ public class HomePageClass {
 	@FindBy(tagName = "a") List<WebElement> allLinks;
 	@FindBy(xpath="//*[@id=\"__nuxt\"]/div/div[3]/section/div/div/ul/li")List<WebElement>typeofPlans;
 	@FindBy(xpath="//*[@id=\"Public\"]")WebElement typePublic;
+	@FindBy(xpath="//*[@id=\"__nuxt\"]/div/div[3]/section/div/div/button")WebElement morePlans;
 	
 
     
@@ -217,6 +218,7 @@ public class HomePageClass {
 	{
 		JavascriptExecutor js=(JavascriptExecutor)driver;
 		js.executeScript("scrollBy(0,2500)");
+		morePlans.click();
 	}
 	
 	public void screensht() throws Exception
