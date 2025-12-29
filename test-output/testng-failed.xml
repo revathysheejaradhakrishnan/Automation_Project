@@ -1,53 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
-  <test thread-count="5" name="Test(failed)">
+<suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="policybazar_TestPackage.MedicalHstryPage_TestClass">
-        <methods>
-          <include name="objCreationMthd"/>
-          <include name="initialCaseTest"/>
-          <include name="whatsappTest"/>
-          <include name="setUpMthd"/>
-          <include name="viewplansTest"/>
-        </methods>
-      </class> <!-- policybazar_TestPackage.MedicalHstryPage_TestClass -->
-      <class name="policybazar_TestPackage.InfoPage_TestClass">
-        <methods>
-          <include name="objCreationMthd"/>
-          <include name="initialTest"/>
-          <include name="setUpMthd"/>
-        </methods>
-      </class> <!-- policybazar_TestPackage.InfoPage_TestClass -->
-      <class name="policybazar_TestPackage.HomePage_TestClass">
-        <methods>
-          <include name="genderSelectionTest"/>
-          <include name="membersTest"/>
-          <include name="objCreationMthd"/>
-          <include name="continuebtnTest"/>
-          <include name="memberSelectionTest"/>
-          <include name="insurerTypeTest"/>
-          <include name="setUpMthd"/>
-        </methods>
-      </class> <!-- policybazar_TestPackage.HomePage_TestClass -->
-      <class name="policybazar_TestPackage.AgePage_TestClass">
-        <methods>
-          <include name="continueClickingTest"/>
-          <include name="objCreationMthd"/>
-          <include name="homePageTest"/>
-          <include name="motherAgeSelectionTest"/>
-          <include name="fatherAgeSelectionTest"/>
-          <include name="setUpMthd"/>
-          <include name="selfAgeSelectionTest"/>
-        </methods>
-      </class> <!-- policybazar_TestPackage.AgePage_TestClass -->
       <class name="policybazar_TestPackage.PlanPage_TestClass">
         <methods>
           <include name="objCreationMthd"/>
           <include name="initialTest"/>
+          <include name="initial2Test"/>
+          <include name="mockNavigationTest"/>
+          <include name="disclaimerTest"/>
+          <include name="howItWorksTest"/>
+          <include name="bookhomeVisitTest"/>
           <include name="setUpMthd"/>
         </methods>
       </class> <!-- policybazar_TestPackage.PlanPage_TestClass -->
     </classes>
-  </test> <!-- Test(failed) -->
-</suite> <!-- Failed suite [Suite] -->
+  </test> <!-- Default test(failed) -->
+</suite> <!-- Failed suite [Default suite] -->

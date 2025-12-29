@@ -3,23 +3,18 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="policybazar_TestPackage.HomePage_TestClass">
+      <class name="policybazar_TestPackage.PlanPage_TestClass">
         <methods>
-          <include name="genderSelectionTest"/>
-          <include name="membersTest"/>
-          <include name="languageverifyTest"/>
           <include name="objCreationMthd"/>
-          <include name="continuebtnTest"/>
-          <include name="verifyPlanTypesTest"/>
-          <include name="logoTest"/>
-          <include name="titleverificationTest"/>
-          <include name="memberSelectionTest"/>
-          <include name="insurerTypeTest"/>
-          <include name="screenshotTest"/>
-          <include name="scrollDownTest"/>
+          <include name="initialTest"/>
+          <include name="initial2Test"/>
+          <include name="mockNavigationTest"/>
+          <include name="disclaimerTest"/>
+          <include name="howItWorksTest"/>
+          <include name="bookhomeVisitTest"/>
           <include name="setUpMthd"/>
         </methods>
-      </class> <!-- policybazar_TestPackage.HomePage_TestClass -->
+      </class> <!-- policybazar_TestPackage.PlanPage_TestClass -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
