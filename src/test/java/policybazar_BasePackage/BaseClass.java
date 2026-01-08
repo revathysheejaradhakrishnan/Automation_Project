@@ -1,10 +1,14 @@
 package policybazar_BasePackage;
 
 import java.time.Duration;
+
+import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.BeforeTest;
 import policybazar_PagePackage.AgePageClass;
+import policybazar_PagePackage.BazarPageClass;
 import policybazar_PagePackage.CityPageClass;
 import policybazar_PagePackage.HomePageClass;
 import policybazar_PagePackage.InfoPageClass;
@@ -13,20 +17,24 @@ import policybazar_PagePackage.PlanPageClass;
 
 public class BaseClass {
 
-	public static ChromeDriver driver;
+	public static WebDriver driver;
 	public HomePageClass homeObj;
 	public AgePageClass ageObj;
 	public CityPageClass cityObj;
 	public InfoPageClass infoObj;
 	public MedicalHstryPageClass medObj;
 	public PlanPageClass planObj;
+	public BazarPageClass bazarObj;
 
 	@BeforeTest
 	public void setUpMthd() {
-		driver = new ChromeDriver();
+		ChromeOptions options=new ChromeOptions();
+		options.addArguments("--incognito");
+		
+		driver=new ChromeDriver(options);
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));
 		//driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(100));
-		driver.get("https://health.policybazaar.com/?new=1&offerid=6&utm_source=google_brand&utm_medium=cpc&utm_term=Policybazaar+health+insurance&utm_campaign=PolicyBazaar_Health_Exact00Health_Insurance&gad_source=1&gad_campaignid=346719062&gbraid=0AAAAADwVZjJfmdwUVvjPcASThsRXrIviy&gclid=EAIaIQobChMIndaX5PrBkQMVfqNmAh0QRwSKEAAYASAAEgJZpvD_BwE");
+		driver.get("https://health.policybazaar.com/");		
 		driver.manage().window().maximize();
 	}
 
@@ -38,6 +46,7 @@ public class BaseClass {
 		infoObj = new InfoPageClass(driver);
 		medObj = new MedicalHstryPageClass(driver);
 		planObj = new PlanPageClass(driver);
+		bazarObj=new BazarPageClass(driver);
 	}
 
 }

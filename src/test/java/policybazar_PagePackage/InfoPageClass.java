@@ -22,13 +22,13 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 
 public class InfoPageClass {
 	
-	ChromeDriver driver;
+	WebDriver driver;
 	
 	@FindBy(xpath="//*[@id=\"fullName\"]")WebElement fullname;
 	@FindBy(xpath="//*[@id=\"mobile\"]")WebElement mobile;
 	@FindBy(xpath="//*[@id=\"step4ContinueBtn\"]")WebElement continuebtn;
 	
-	public InfoPageClass(ChromeDriver driver)
+	public InfoPageClass(WebDriver driver)
 	{
 		this.driver=driver;
 		PageFactory.initElements(driver,this);

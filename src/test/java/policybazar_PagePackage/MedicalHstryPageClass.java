@@ -13,7 +13,7 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 
 public class MedicalHstryPageClass {
 	
-	ChromeDriver driver;
+	WebDriver driver;
 	
 	@FindBy(xpath="//*[@id='form4']//label")List<WebElement> diseases;
 	@FindBy(xpath="//*[@id=\"__nuxt\"]/div/div[1]/div/section[2]/button")WebElement viewplans;
@@ -21,7 +21,7 @@ public class MedicalHstryPageClass {
 	// //*[@id="form4"]/div[3]/label
 	// //*[@id="form4"]/div[3]/label/span
 	
-	public MedicalHstryPageClass(ChromeDriver driver)
+	public MedicalHstryPageClass(WebDriver driver)
 	{
 		PageFactory.initElements(driver, this);
 		this.driver=driver;

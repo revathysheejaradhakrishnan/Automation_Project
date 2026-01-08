@@ -25,7 +25,7 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 public class HomePageClass {
 	
 	
-	ChromeDriver driver;
+	WebDriver driver;
 	@FindBy(xpath="//*[@id=\"__nuxt\"]/div/div[1]/form/section[1]/article/div[1]/div/div[1]/label/span")WebElement male_btn;
 	@FindBy(xpath="//*[@id=\"__nuxt\"]/div/div[1]/form/section[1]/article/div[1]/div/div[2]/label/span")WebElement female_btn;
 	@FindBy(xpath="//*[@id=\"__nuxt\"]/div/div[1]/form/section[1]/article/p[2]/a")WebElement moremembers;
@@ -40,10 +40,11 @@ public class HomePageClass {
 	@FindBy(xpath="//*[@id=\"__nuxt\"]/div/div[3]/section/div/div/ul/li")List<WebElement>typeofPlans;
 	@FindBy(xpath="//*[@id=\"Public\"]")WebElement typePublic;
 	@FindBy(xpath="//*[@id=\"__nuxt\"]/div/div[3]/section/div/div/button")WebElement morePlans;
-	
+	@FindBy(xpath="//*[@id=\"__nuxt\"]/header/section/div[1]/a")WebElement linkPolicybazar;
+
 
     
-	public HomePageClass(ChromeDriver driver)
+	public HomePageClass(WebDriver driver)
 	{
 		this.driver=driver;
 		PageFactory.initElements(driver,this);
@@ -228,6 +229,11 @@ public class HomePageClass {
 		File s1=logo.getScreenshotAs(OutputType.FILE);
 		FileHandler.copy(s1,new File("./Screenshots/policybazar2.png"));
 		System.out.println("Screenshots of scrolled page and logo saved successfully");
+	}
+	
+	public void bazarmthd()
+	{
+		linkPolicybazar.click();
 	}
 	
 	}

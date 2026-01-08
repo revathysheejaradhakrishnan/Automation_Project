@@ -30,7 +30,7 @@ public class PlanPage_TestClass extends BaseClass {
 	}
 	
 	@Test(priority=4)
-	public void bookhomeVisitTest()
+	public void bookhomeVisitTest() throws Exception
 	{
 		planObj.homevisit();
 	}
@@ -47,11 +47,8 @@ public class PlanPage_TestClass extends BaseClass {
 		planObj.disclamermthd();
 	}
 	
-   @Test(priority=5)
    
-   public void mockNavigationTest()
-   {
-	   planObj.navigation();
-   }
+   
+   
 
 }

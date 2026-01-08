@@ -5,6 +5,7 @@
     <classes>
       <class name="policybazar_TestPackage.MedicalHstryPage_TestClass">
         <methods>
+          <include name="navigationTest"/>
           <include name="objCreationMthd"/>
           <include name="initialCaseTest"/>
           <include name="whatsappTest"/>
@@ -27,6 +28,8 @@
           <include name="continuebtnTest"/>
           <include name="memberSelectionTest"/>
           <include name="insurerTypeTest"/>
+          <include name="screenshotTest"/>
+          <include name="scrollDownTest"/>
           <include name="setUpMthd"/>
         </methods>
       </class> <!-- policybazar_TestPackage.HomePage_TestClass -->
@@ -34,8 +37,8 @@
         <methods>
           <include name="continueClickingTest"/>
           <include name="objCreationMthd"/>
-          <include name="homePageTest"/>
           <include name="motherAgeSelectionTest"/>
+          <include name="homePageTest"/>
           <include name="fatherAgeSelectionTest"/>
           <include name="setUpMthd"/>
           <include name="selfAgeSelectionTest"/>

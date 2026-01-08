@@ -12,12 +12,12 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 
 public class CityPageClass {
 	
-	ChromeDriver driver;
+	WebDriver driver;
 	
 	@FindBy(xpath="//*[@id=\"city\"]")WebElement cityelement;
 	@FindBy(xpath="//*[@id=\"step3ContinueBtn\"]")WebElement continueclick;
 	
-	public CityPageClass(ChromeDriver driver)
+	public CityPageClass(WebDriver driver)
 	{
 		PageFactory.initElements(driver, this);
 		this.driver=driver;

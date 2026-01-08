@@ -13,7 +13,7 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 
 public class AgePageClass {
 	
-	ChromeDriver driver;
+	WebDriver driver;
 	
 	@FindBy(xpath="//*[@id=\"Self\"]")WebElement myage; 
 	@FindBy(xpath="//*[@id=\"Mother\"]")WebElement motherage;
@@ -22,7 +22,7 @@ public class AgePageClass {
 	@FindBy(xpath="/html/body/div[1]/div/div[1]/form/section[2]/button")WebElement continuebtn;
 	
 	
-	public AgePageClass(ChromeDriver driver)
+	public AgePageClass(WebDriver driver)
 	{
 		this.driver=driver;
 		PageFactory.initElements(driver, this);
