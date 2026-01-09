@@ -1,73 +1,57 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="1" total="8" passed="7" failed="0" skipped="0">
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-01-07T01:53:27 IST" name="Default suite" finished-at="2026-01-07T01:57:33 IST" duration-ms="246458">
+  <suite started-at="2026-01-09T19:39:14 IST" name="Default suite" finished-at="2026-01-09T19:42:31 IST" duration-ms="197333">
     <groups>
     </groups>
-    <test started-at="2026-01-07T01:53:27 IST" name="Default test" finished-at="2026-01-07T01:57:33 IST" duration-ms="246458">
-      <class name="policybazar_TestPackage.BazarPage_TestClass">
-        <test-method is-config="true" signature="setUpMthd()[pri:0, instance:policybazar_TestPackage.BazarPage_TestClass@7eac9008]" started-at="2026-01-07T01:53:27 IST" name="setUpMthd" finished-at="2026-01-07T01:56:42 IST" duration-ms="195264" status="PASS">
+    <test started-at="2026-01-09T19:39:14 IST" name="Default test" finished-at="2026-01-09T19:42:31 IST" duration-ms="197333">
+      <class name="policybazar_TestPackage.PlanPage_TestClass">
+        <test-method is-config="true" signature="setUpMthd()[pri:0, instance:policybazar_TestPackage.PlanPage_TestClass@3b0090a4]" started-at="2026-01-09T19:39:14 IST" name="setUpMthd" finished-at="2026-01-09T19:40:32 IST" duration-ms="78601" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUpMthd -->
-        <test-method is-config="true" signature="objCreationMthd()[pri:0, instance:policybazar_TestPackage.BazarPage_TestClass@7eac9008]" started-at="2026-01-07T01:56:43 IST" name="objCreationMthd" finished-at="2026-01-07T01:56:44 IST" duration-ms="1158" status="PASS">
+        <test-method is-config="true" signature="objCreationMthd()[pri:0, instance:policybazar_TestPackage.PlanPage_TestClass@3b0090a4]" started-at="2026-01-09T19:40:32 IST" name="objCreationMthd" finished-at="2026-01-09T19:40:36 IST" duration-ms="3877" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- objCreationMthd -->
-        <test-method signature="bazarTest()[pri:0, instance:policybazar_TestPackage.BazarPage_TestClass@7eac9008]" started-at="2026-01-07T01:56:44 IST" name="bazarTest" finished-at="2026-01-07T01:57:03 IST" duration-ms="19569" status="PASS">
+        <test-method signature="initialTest()[pri:0, instance:policybazar_TestPackage.PlanPage_TestClass@3b0090a4]" started-at="2026-01-09T19:40:36 IST" name="initialTest" finished-at="2026-01-09T19:42:01 IST" duration-ms="84794" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- bazarTest -->
-        <test-method is-config="true" signature="objCreationMthd()[pri:0, instance:policybazar_TestPackage.BazarPage_TestClass@7eac9008]" started-at="2026-01-07T01:57:03 IST" name="objCreationMthd" finished-at="2026-01-07T01:57:04 IST" duration-ms="4" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- objCreationMthd -->
-        <test-method signature="titleverificationTest()[pri:1, instance:policybazar_TestPackage.BazarPage_TestClass@7eac9008]" started-at="2026-01-07T01:57:04 IST" name="titleverificationTest" finished-at="2026-01-07T01:57:04 IST" duration-ms="152" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- titleverificationTest -->
-        <test-method is-config="true" signature="objCreationMthd()[pri:0, instance:policybazar_TestPackage.BazarPage_TestClass@7eac9008]" started-at="2026-01-07T01:57:04 IST" name="objCreationMthd" finished-at="2026-01-07T01:57:04 IST" duration-ms="8" status="PASS">
+        </test-method> <!-- initialTest -->
+        <test-method is-config="true" signature="objCreationMthd()[pri:0, instance:policybazar_TestPackage.PlanPage_TestClass@3b0090a4]" started-at="2026-01-09T19:42:01 IST" name="objCreationMthd" finished-at="2026-01-09T19:42:01 IST" duration-ms="7" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- objCreationMthd -->
-        <test-method signature="linkTest()[pri:2, instance:policybazar_TestPackage.BazarPage_TestClass@7eac9008]" started-at="2026-01-07T01:57:04 IST" name="linkTest" finished-at="2026-01-07T01:57:18 IST" duration-ms="14115" status="PASS">
+        <test-method signature="initial2Test()[pri:1, instance:policybazar_TestPackage.PlanPage_TestClass@3b0090a4]" started-at="2026-01-09T19:42:01 IST" name="initial2Test" finished-at="2026-01-09T19:42:25 IST" duration-ms="23908" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- linkTest -->
-        <test-method is-config="true" signature="objCreationMthd()[pri:0, instance:policybazar_TestPackage.BazarPage_TestClass@7eac9008]" started-at="2026-01-07T01:57:18 IST" name="objCreationMthd" finished-at="2026-01-07T01:57:18 IST" duration-ms="4" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- objCreationMthd -->
-        <test-method signature="moreAboutPolicyBazarTest()[pri:3, instance:policybazar_TestPackage.BazarPage_TestClass@7eac9008]" started-at="2026-01-07T01:57:18 IST" name="moreAboutPolicyBazarTest" finished-at="2026-01-07T01:57:31 IST" duration-ms="13057" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- moreAboutPolicyBazarTest -->
-        <test-method is-config="true" signature="objCreationMthd()[pri:0, instance:policybazar_TestPackage.BazarPage_TestClass@7eac9008]" started-at="2026-01-07T01:57:31 IST" name="objCreationMthd" finished-at="2026-01-07T01:57:31 IST" duration-ms="5" status="PASS">
+        </test-method> <!-- initial2Test -->
+        <test-method is-config="true" signature="objCreationMthd()[pri:0, instance:policybazar_TestPackage.PlanPage_TestClass@3b0090a4]" started-at="2026-01-09T19:42:25 IST" name="objCreationMthd" finished-at="2026-01-09T19:42:25 IST" duration-ms="14" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- objCreationMthd -->
-        <test-method signature="customerTest()[pri:4, instance:policybazar_TestPackage.BazarPage_TestClass@7eac9008]" started-at="2026-01-07T01:57:31 IST" name="customerTest" finished-at="2026-01-07T01:57:32 IST" duration-ms="650" status="PASS">
+        <test-method signature="howItWorksTest()[pri:2, instance:policybazar_TestPackage.PlanPage_TestClass@3b0090a4]" started-at="2026-01-09T19:42:25 IST" name="howItWorksTest" finished-at="2026-01-09T19:42:28 IST" duration-ms="3212" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- customerTest -->
-        <test-method is-config="true" signature="objCreationMthd()[pri:0, instance:policybazar_TestPackage.BazarPage_TestClass@7eac9008]" started-at="2026-01-07T01:57:32 IST" name="objCreationMthd" finished-at="2026-01-07T01:57:32 IST" duration-ms="6" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- objCreationMthd -->
-        <test-method signature="insuranceTypesTest()[pri:5, instance:policybazar_TestPackage.BazarPage_TestClass@7eac9008]" started-at="2026-01-07T01:57:32 IST" name="insuranceTypesTest" finished-at="2026-01-07T01:57:32 IST" duration-ms="371" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- insuranceTypesTest -->
-        <test-method is-config="true" signature="objCreationMthd()[pri:0, instance:policybazar_TestPackage.BazarPage_TestClass@7eac9008]" started-at="2026-01-07T01:57:32 IST" name="objCreationMthd" finished-at="2026-01-07T01:57:32 IST" duration-ms="2" status="PASS">
+        </test-method> <!-- howItWorksTest -->
+        <test-method is-config="true" signature="objCreationMthd()[pri:0, instance:policybazar_TestPackage.PlanPage_TestClass@3b0090a4]" started-at="2026-01-09T19:42:28 IST" name="objCreationMthd" finished-at="2026-01-09T19:42:28 IST" duration-ms="6" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- objCreationMthd -->
-        <test-method signature="partnerTest()[pri:6, instance:policybazar_TestPackage.BazarPage_TestClass@7eac9008]" started-at="2026-01-07T01:57:32 IST" name="partnerTest" finished-at="2026-01-07T01:57:33 IST" duration-ms="1106" status="PASS">
+        <test-method signature="disclaimerTest()[pri:3, instance:policybazar_TestPackage.PlanPage_TestClass@3b0090a4]" started-at="2026-01-09T19:42:28 IST" name="disclaimerTest" finished-at="2026-01-09T19:42:29 IST" duration-ms="269" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- partnerTest -->
-      </class> <!-- policybazar_TestPackage.BazarPage_TestClass -->
+        </test-method> <!-- disclaimerTest -->
+        <test-method is-config="true" signature="objCreationMthd()[pri:0, instance:policybazar_TestPackage.PlanPage_TestClass@3b0090a4]" started-at="2026-01-09T19:42:29 IST" name="objCreationMthd" finished-at="2026-01-09T19:42:29 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objCreationMthd -->
+        <test-method signature="bookhomeVisitTest()[pri:4, instance:policybazar_TestPackage.PlanPage_TestClass@3b0090a4]" started-at="2026-01-09T19:42:29 IST" name="bookhomeVisitTest" finished-at="2026-01-09T19:42:31 IST" duration-ms="2446" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bookhomeVisitTest -->
+      </class> <!-- policybazar_TestPackage.PlanPage_TestClass -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

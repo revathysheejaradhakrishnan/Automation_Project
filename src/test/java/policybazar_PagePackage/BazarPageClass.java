@@ -30,7 +30,9 @@ public class BazarPageClass {
 	@FindBy(xpath="//*[@id=\"moreMenu\"]/div/div/a")WebElement closebtn;
 	@FindBy(xpath="/html/body/main/div[2]/section/div/a/div/div")List<WebElement> typesOfInsurances;
 	@FindBy(xpath="/html/body/section/div/div/div/div/div[2]/a") List<WebElement> partners;
-	@FindBy(xpath="/html/body/main/div[2]/section/div[13]/a/div[1]")WebElement employeeGroupHealthIns;
+	@FindBy(xpath="/html/body/main/div[2]/section/div[13]")WebElement employeeGroupHealthIns;
+	@FindBy(xpath="//*[@id=\"MobileNo\"]")WebElement mob;
+	@FindBy(xpath="/html/body/main/section[1]/div/section[2]/div[1]/div[2]/button")WebElement viewplan;
 	
 	//pet insuarnce,, health calculators,, financial calculators,, employees group health insu,,travel insurance, two wheeler insrnce,,
 	// got a qs about insurnc ,, fraud,,income tax calc,SIP calculator,term insurance calculator,careers,contact us
@@ -160,11 +162,13 @@ public class BazarPageClass {
 	public void partnermthd()
 	{
 		System.out.println("The total count of partners of policy bazar :"+ partners.size());
+		System.out.println("The titles of partners are :");
 		for(WebElement p: partners)
 		{
-			System.out.println("The titles of partners are :");
+			
 			System.out.println(p.getAttribute("title"));
 		}
+		driver.navigate().refresh();
 	}
 	
 	
@@ -178,11 +182,6 @@ public class BazarPageClass {
 		financialCalculators.click();
 	}
 	
-	public void employeeGroupInsMthd()
-	{
-		System.out.println("navigating to Employee Group Health Insurance");
-		employeeGroupHealthIns.click();
-	}
 	
 	
 }

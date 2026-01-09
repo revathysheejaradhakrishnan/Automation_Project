@@ -91,6 +91,8 @@ public class HomePageClass {
 		URL link=obj.toURL();
 		HttpURLConnection conn=(HttpURLConnection)link.openConnection();
 		conn.setRequestMethod("GET");
+		conn.setConnectTimeout(5000);
+        conn.setReadTimeout(5000);
         conn.connect();
 		responseCode=conn.getResponseCode();
 		
@@ -141,8 +143,9 @@ public class HomePageClass {
 	
 	public int validateHomePageMainLink() throws Exception
     {
-        String url = driver.getCurrentUrl();
-        return linkvalidation(url);
+        String currenturl = driver.getCurrentUrl();
+        System.out.println(currenturl);
+        return linkvalidation(currenturl);
     }
 	
 	
