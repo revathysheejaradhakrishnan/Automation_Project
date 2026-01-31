@@ -4,7 +4,7 @@ import org.testng.annotations.Test;
 
 import policybazar_BasePackage.BaseClass;
 
-public class HomePage_TestClass extends BaseClass {
+public class MemberSelPage_TestClass extends BaseClass {
 	
 	@Test(priority=0)
 	public void genderSelectionTest()
@@ -32,14 +32,15 @@ public class HomePage_TestClass extends BaseClass {
 	        
 	        int responseCode = homeObj.validateHomePageMainLink();
 	        System.out.println("Home Page URL Response Code: " + responseCode);
-	        Assert.assertEquals(responseCode, 0,"Home Page main URL is not broken,but timed out. Response code: " + responseCode);
+	        Assert.assertNotEquals(responseCode, 0,"Home Page URL request failed or timed out.");
+	        Assert.assertTrue(responseCode < 400,"Home Page main URL is broken. Response code: " + responseCode);
 	    }
 	  
 	  @Test(priority=4)
 	  public void validateAllLinksOnHomePageTest() throws Exception
 	  {
 	      boolean brokenFound = homeObj.validateAllLinksOnPage();
-	      Assert.assertTrue(brokenFound, "One or more broken links found on the page");
+	      Assert.assertFalse(brokenFound, "One or more broken links found on the page");
 	  }
 	  
 	  
@@ -50,7 +51,7 @@ public class HomePage_TestClass extends BaseClass {
 		{
 		    String default_language = homeObj.language();
 		    System.out.println("Default language displayed on Home Page: " + default_language);
-            Assert.assertEquals( default_language, "English","Default language is not English");
+            Assert.assertEquals( default_language, "English","Default language is English");
             System.out.println("Language verification PASSED");
 
 		}

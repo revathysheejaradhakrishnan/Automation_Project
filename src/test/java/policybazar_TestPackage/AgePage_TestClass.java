@@ -7,7 +7,7 @@ import policybazar_BasePackage.BaseClass;
 public class AgePage_TestClass extends BaseClass{
 	
 	@Test(priority=0)
-	public void homePageTest()
+	public void memberPageTest()
 	{
 		homeObj.gender("female");
 		homeObj.selectMember();

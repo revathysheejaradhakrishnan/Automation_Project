@@ -3,13 +3,13 @@
 <suite name="Suite">
   <test thread-count="5" name="Test">
     <classes>
-      <class name="policybazar_TestPackage.BazarPage_TestClass"/>
-      <class name="policybazar_TestPackage.CityPage_TestClass"/>
-      <class name="policybazar_TestPackage.HomePage_TestClass"/>
-      <class name="policybazar_TestPackage.InfoPage_TestClass"/>
-      <class name="policybazar_TestPackage.PlanPage_TestClass"/>
-      <class name="policybazar_TestPackage.MedicalHstryPage_TestClass"/>
+      <class name="policybazar_TestPackage.MemberSelPage_TestClass"/>
       <class name="policybazar_TestPackage.AgePage_TestClass"/>
+      <class name="policybazar_TestPackage.CityPage_TestClass"/>
+      <class name="policybazar_TestPackage.InfoPage_TestClass"/>
+      <class name="policybazar_TestPackage.MedicalHstryPage_TestClass"/>
+      <class name="policybazar_TestPackage.PlanPage_TestClass"/>
+      <class name="policybazar_TestPackage.BazarPage_TestClass"/>
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->

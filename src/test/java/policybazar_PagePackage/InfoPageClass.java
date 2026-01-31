@@ -58,18 +58,20 @@ public class InfoPageClass {
 	        String Mobile_Number = formatter.formatCellValue(sh.getRow(i).getCell(1));
 			
             
-			System.out.println("Full Name is "+ Full_Name);
-			System.out.println("Mobile Number is "+ Mobile_Number);
+			//System.out.println("Full Name is "+ Full_Name);
+			//System.out.println("Mobile Number is "+ Mobile_Number);
 			
 			// Skip rows with no data
 		    if (Full_Name.isBlank() && Mobile_Number.isBlank()) {
 		        System.out.println("Skipping blank data row at index: " + i);
 		        continue;
 		    }
+		    else {
+		    	System.out.println("Full Name is "+ Full_Name);
+				System.out.println("Mobile Number is "+ Mobile_Number);
+		    }
 			
 			driver.navigate().refresh();
-			
-			
 			
 			WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
 		    wait.until(ExpectedConditions.visibilityOf(fullname));
@@ -78,14 +80,9 @@ public class InfoPageClass {
 			
 			handleAlertIfPresent();
 			
-			//fullname.sendKeys(Keys.CONTROL,"a");
-			//fullname.sendKeys(Keys.DELETE);
-		    //mobile.sendKeys(Keys.CONTROL,"a");
-		    //mobile.sendKeys(Keys.DELETE);
-		    
 		    clearFields();
 		    
-		    handleAlertIfPresent();
+		   // handleAlertIfPresent();
 			
 			fullname.sendKeys(Full_Name);
 			fullname.sendKeys(Keys.TAB);
@@ -95,25 +92,14 @@ public class InfoPageClass {
 			
 			
 			wait.until(ExpectedConditions.elementToBeClickable(continuebtn)).click();
-			
 			handleAlertIfPresent();
-			
-			 // MOCK next page directly after click
-            System.out.println("Mocking navigation to next page for: " + Full_Name);
-            driver.get("https://health.policybazaar.com/ped?mocked=true");
-            new WebDriverWait(driver, Duration.ofSeconds(5)).until(ExpectedConditions.urlContains("mocked=true"));
-            break;
             
-		    
-            //boolean alertShown = handleAlertIfPresent();
-            //if (alertShown) {
-            //   System.out.println("Navigation blocked for: " + Full_Name);
-            //   System.out.println("Mocking navigation to next page...");
-            //   driver.get("https://health.policybazaar.com/ped?mocked=true");
-             //  Thread.sleep(2000);
-            //}
- 
-        }
+		 }
+		 // mock next page directly after click
+        System.out.println("Mocking navigation to next page ");
+        driver.get("https://health.policybazaar.com/ped?mocked=true");
+        new WebDriverWait(driver, Duration.ofSeconds(5)).until(ExpectedConditions.urlContains("mocked=true"));
+        
 	}
 	
 	 public void clearFields() {
@@ -122,7 +108,7 @@ public class InfoPageClass {
 
 	        mobile.sendKeys(Keys.CONTROL, "a");
 	        mobile.sendKeys(Keys.DELETE);
-	    }
+	   }
 
 
 	public boolean handleAlertIfPresent() 

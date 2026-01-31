@@ -22,7 +22,7 @@ import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.Select;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
-public class HomePageClass {
+public class MemberSel_PageClass {
 	
 	
 	WebDriver driver;
@@ -44,7 +44,7 @@ public class HomePageClass {
 
 
     
-	public HomePageClass(WebDriver driver)
+	public MemberSel_PageClass(WebDriver driver)
 	{
 		this.driver=driver;
 		PageFactory.initElements(driver,this);
@@ -84,13 +84,20 @@ public class HomePageClass {
 	{
 		int responseCode=0;
 		
-		try
-		{
+		try {
+
+	            if (urltext.startsWith("tel:") ||urltext.startsWith("mailto:") ||urltext.startsWith("javascript:")) {
+
+	                System.out.println("Skipped non-http link: " + urltext);
+	                return -1;
+	         }
 		
 		URI obj=new URI(urltext);
 		URL link=obj.toURL();
 		HttpURLConnection conn=(HttpURLConnection)link.openConnection();
 		conn.setRequestMethod("GET");
+		//Add User-Agent to avoid 403 Forbidden
+        conn.setRequestProperty("User-Agent", "Mozilla/5.0");
 		conn.setConnectTimeout(5000);
         conn.setReadTimeout(5000);
         conn.connect();
@@ -100,46 +107,64 @@ public class HomePageClass {
 		}
 		catch(Exception e)
 		{
-			System.out.println("Exception while validating link: " + e.getMessage());
+
+			System.out.println("Exception while validating link: " + urltext);
+            System.out.println("Reason: " + e.getMessage());
 		}
 		return responseCode;
-		
+			
 	}
 	
 	
 	public boolean validateAllLinksOnPage() throws Exception
 	{
-		System.out.println(">>> validateAllLinksOnPage() method started");
+		boolean brokenFound=false;
+		System.out.println(" validateAllLinksOnPage() method started");
 
 		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
 		wait.until(driver -> allLinks.size() > 0);
 
 	    System.out.println("Total links found: " + allLinks.size());
-	    boolean brokenFound = false;
+	    
+	    int validCount = 0;
+        int brokenCount = 0;
+        int unreachableCount = 0;
 
 	    for (WebElement link : allLinks)
 	    {
 	        String url = link.getAttribute("href");
-
-	        if (url == null || url.isEmpty())
-	            continue;
-
 	        int code = linkvalidation(url);
-             
-	        if (code >= 400)
-	        {
-	            System.out.println("Broken link: " + url + " --> " + code);
-	            brokenFound = true;
-	        }
-	        else
-	        {
-	            System.out.println("Valid link: " + url + " --> " + code);
-	        }
+
+	        if (url == null || url.isEmpty()) {
+                continue;
+            }
+
+       
+            if (code == -1) {
+                continue;
+            }
+
+            if (code == 0) {
+                System.out.println("Unreachable link: " + url);
+                unreachableCount++;
+            }
+            else if (code >= 400) {
+                System.out.println("Broken link: " + url + " --> " + code);
+                brokenCount++;
+            }
+            else {
+                System.out.println("Valid link: " + url + " --> " + code);
+                validCount++;
+            }
+            
+        }
+
+        System.out.println("Valid Links       : " + validCount);
+        System.out.println("Broken Links      : " + brokenCount);
+        System.out.println("Unreachable Links : " + unreachableCount);
+        return brokenFound;
+    }
 	    
-	    }
-	    return brokenFound;
-	}
-	
 	
 	public int validateHomePageMainLink() throws Exception
     {

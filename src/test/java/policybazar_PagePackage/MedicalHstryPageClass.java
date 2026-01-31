@@ -18,8 +18,6 @@ public class MedicalHstryPageClass {
 	@FindBy(xpath="//*[@id='form4']//label")List<WebElement> diseases;
 	@FindBy(xpath="//*[@id=\"__nuxt\"]/div/div[1]/div/section[2]/button")WebElement viewplans;
 	@FindBy(xpath="//*[@id=\"form4\"]/div[3]/label")WebElement whatsapp;
-	// //*[@id="form4"]/div[3]/label
-	// //*[@id="form4"]/div[3]/label/span
 	
 	public MedicalHstryPageClass(WebDriver driver)
 	{

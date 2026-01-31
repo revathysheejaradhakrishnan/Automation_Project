@@ -1,12 +1,6 @@
 package policybazar_PagePackage;
-
-import java.net.HttpURLConnection;
-import java.net.URI;
-import java.net.URL;
 import java.time.Duration;
 import java.util.List;
-
-import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -18,11 +12,8 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 
 public class BazarPageClass {
 	WebDriver driver;
-	
 	@FindBy(tagName = "a") List<WebElement> links;
 	@FindBy(xpath="/html/body/div[7]/div/div[3]/ul/li[5]")WebElement happy;
-	@FindBy(xpath="/html/body/div[7]/div/div[2]/a[1]")WebElement healthCalculators;
-	@FindBy(xpath="/html/body/div[7]/div/div[2]/a[2]")WebElement financialCalculators;
 	@FindBy(xpath="/html/body/div[9]/div/div[1]")WebElement customerSaying;
 	@FindBy(xpath="/html/body/div[9]/div/div[2]/div/button[2]")WebElement rightsideArrow;
 	@FindBy(xpath="/html/body/div[9]/div/div[2]/div/button[1]")WebElement leftarrow;
@@ -37,75 +28,10 @@ public class BazarPageClass {
 	//pet insuarnce,, health calculators,, financial calculators,, employees group health insu,,travel insurance, two wheeler insrnce,,
 	// got a qs about insurnc ,, fraud,,income tax calc,SIP calculator,term insurance calculator,careers,contact us
 	
-	
-
 	public BazarPageClass(WebDriver driver)
 	{
-		this.driver=driver;
 		PageFactory.initElements(driver, this);
-	}
-	
-	public int linkvalidation(String urltext) throws Exception 
-	{
-		int responseCode=0;
-		
-		try
-		{
-		
-			URI uri = new URI(urltext);
-	        URL url = uri.toURL();
-
-	        HttpURLConnection conn = (HttpURLConnection) url.openConnection();
-	        conn.setRequestMethod("GET");
-	        conn.setConnectTimeout(5000);
-	        conn.setReadTimeout(5000);
-	        conn.connect();
-
-	        responseCode = conn.getResponseCode();
-		
-		
-		}
-		catch(Exception e)
-		{
-			System.out.println("Exception while validating link: " + e.getMessage());
-		}
-		return responseCode;
-		
-	}
-	
-	
-	public boolean validateAllLinksOnPage() throws Exception 
-	{
-	    System.out.println(">>validateAllLinksOnPage() started");
-
-	    WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-	    wait.until(d -> links.size() > 0);
-
-	    System.out.println("Total links found: " + links.size());
-	    boolean brokenFound = false;
-
-	    for (WebElement link : links)
-	    {
-	        String url = link.getAttribute("href");
-
-	        if (url == null || url.isEmpty() ||url.startsWith("javascript") || url.startsWith("mailto"))
-	        {
-	            continue;
-	        }
-
-	        int responseCode = linkvalidation(url);
-
-	        if ( responseCode>= 400)
-	        {
-	            System.out.println(" Broken link: " + url + " --> " + responseCode);
-	            brokenFound = true;
-	        }
-	        else
-	        {
-	            System.out.println(" Valid link: " + url + " --> " + responseCode);
-	        }
-	    }
-	    return brokenFound;
+		this.driver=driver;
 	}
 	
 	public String pagetitle()
@@ -126,7 +52,6 @@ public class BazarPageClass {
 	    System.out.println("The innner text of the hovered element is :"+ happy.getText());
 	    knowMore.click();
 	    //js.executeScript("arguments[0].click();",knowMore );
-	   
 	    Thread.sleep(2000);
 	    closebtn.click();
 	    //js.executeScript("arguments[0].click();",closebtn );
@@ -169,17 +94,6 @@ public class BazarPageClass {
 			System.out.println(p.getAttribute("title"));
 		}
 		driver.navigate().refresh();
-	}
-	
-	
-	public void healthcalc()
-	{
-		healthCalculators.click();
-	}
-	
-	public void financialcalc()
-	{
-		financialCalculators.click();
 	}
 	
 	
